@@ -1,0 +1,1 @@
+# fabric-store-franchise-registry
